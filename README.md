@@ -66,3 +66,16 @@ Each record contains:
 The repository contains sample detection data for demonstration. Actual Firebase credentials and full Base64 image data are not included for security and repository-size considerations.
 
 For more details, see the [`firebase`](firebase/) directory.
+
+## Team Members
+
+| Team Member | Role |
+|---|---|
+| **Lohith** | Firebase / Database |
+| **Tulika Jaiswal** | Firebase / Database |
+| **Suvradeep Mandal** | YOLO / Machine Learning |
+| **Prapti Saha** | Website / Dashboard |
+| **Sujith** | Python Code |
+| **Swarnajith Das** | Python Code |
+
+The project was developed collaboratively, with each team member contributing to a specific component of the railway track monitoring system.
