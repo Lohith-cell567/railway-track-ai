@@ -79,3 +79,13 @@ For more details, see the [`firebase`](firebase/) directory.
 | **Swarnajith Das** | Python Code |
 
 The project was developed collaboratively, with each team member contributing to a specific component of the railway track monitoring system.
+
+## Key Features
+
+- AI-based railway track crack detection using YOLO
+- Real-time detection data generation in JSON format
+- Firebase Realtime Database for cloud-based detection storage
+- Web-based dashboard for monitoring and analysis
+- Detection records include confidence, location, timestamp, and image reference
+- Modular architecture allowing AI detection, database, and dashboard components to work together
+- Future-ready design for GPS-based defect location tracking
