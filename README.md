@@ -99,3 +99,12 @@ The project was developed collaboratively, with each team member contributing to
 - Structured detection data including ID, confidence, location, timestamp, and image reference.
 - Integrated the cloud database layer into the overall project architecture.
 - Prepared sample detection data and Firebase documentation for project deployment and demonstration.
+
+  ## Future Enhancements
+
+- Integrate GPS coordinates with each detected defect for precise railway location mapping.
+- Deploy the camera system on a moving inspection train for real-world track monitoring.
+- Improve crack detection accuracy with additional railway track image datasets.
+- Add automated alerts for high-severity defects.
+- Expand the dashboard with historical detection analytics and defect trends.
+- Enable continuous real-time monitoring across multiple track segments.
