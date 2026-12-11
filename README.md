@@ -89,3 +89,13 @@ The project was developed collaboratively, with each team member contributing to
 - Detection records include confidence, location, timestamp, and image reference
 - Modular architecture allowing AI detection, database, and dashboard components to work together
 - Future-ready design for GPS-based defect location tracking
+
+  ## My Contribution
+
+**Lohith – Firebase / Database**
+
+- Designed and configured the Firebase Realtime Database structure.
+- Implemented the `Detections` node for storing railway crack detection records.
+- Structured detection data including ID, confidence, location, timestamp, and image reference.
+- Integrated the cloud database layer into the overall project architecture.
+- Prepared sample detection data and Firebase documentation for project deployment and demonstration.
