@@ -16,3 +16,12 @@ The system combines AI-based crack detection, JSON-based detection data, Firebas
 Railway track cracks and structural defects can develop over time and may pose serious safety risks if they are not identified early. Manual inspection can be time-consuming and may not provide continuous monitoring.
 
 This project aims to support railway inspection by using an AI-based vision system to identify track cracks and transmit the resulting detection information to a cloud database for monitoring and analysis.
+
+## Technologies Used
+
+- **Python** – AI/ML processing and detection pipeline
+- **YOLO** – Railway track crack detection
+- **Firebase Realtime Database** – Cloud storage and real-time detection data management
+- **JSON** – Lightweight detection data exchange
+- **Web Technologies** – Monitoring and analytics dashboard
+- **GitHub** – Source code and project documentation
